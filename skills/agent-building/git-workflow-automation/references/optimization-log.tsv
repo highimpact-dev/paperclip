@@ -1,0 +1,10 @@
+iteration	trigger_pct	nofire_pct	output_pct	lines	status	description
+0	100	100	100	84	baseline	Baseline — all scores 100%, 84 lines, 7 content ref files
+1	100	100	100	73	kept	Remove Minimum Viable Setup section (11 lines) — duplicates Core Pattern, no test coverage
+2	100	100	100	58	kept	Remove inline Stop hook (15 lines) — 05-hooks.md has full coverage, Quick Entry points there
+3	100	100	100	53	kept	Remove Prerequisites section (5 lines) — already in 03-gh-cli-loop.md, no test validates in SKILL.md
+4	100	100	100	51	kept	Remove 2 comment pseudo-code lines in Core Pattern — commands convey the pattern directly
+5	100	100	100	40	kept	Remove Anti-Rationalization table (11 lines) — T5 assertions fully covered by 01-why-it-breaks.md
+6	100	100	100	37	kept	3 cleanups: remove 06 Quick Entry row (untested), blank between code comments, trailing blank
+7	100	100	100	35	kept	Merge 2 intro paragraphs into 1 (2 lines) — same facts preserved
+8	100	100	100	32	kept	Tighten Core Pattern header + collapse 4 numbered steps to 2 comments (3 lines)
